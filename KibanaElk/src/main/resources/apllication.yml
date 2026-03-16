@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ELK-STACK-DIAGANA
+
+server:
+  port: 9400
+
+logging:
+  file: C:\Users\bmd tech\OneDrive\Bureau\logs\elk-stack.log
